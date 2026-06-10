@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Survey Insights Dashboard",
+  "description": "Transforms survey data into automated trend summaries and interactive visual dashboards for instant data analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
